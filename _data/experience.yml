@@ -5,7 +5,8 @@ industry:
     role: Software Engineer Intern, Machine Learning
     note: |
       - Used match confidence and other signals to assess the quality of offline conversion labels for ad ranking.
-      - Weighted training data by label source, then used label quality signals to learn a weight for each example.
+      - Assigned weights by label source so noisier modeled conversions had less influence on training.
+      - Developed a method that learns a weight for each training example from label quality signals.
   - name: AT&T Labs
     logo: att_min.svg
     period: Jun – Aug 2025
