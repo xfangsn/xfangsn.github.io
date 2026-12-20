@@ -12,7 +12,7 @@ industry:
     role: Research Intern (Sr Associate Student Intern Technical II)
     note: |
       - Helped automate 5G base station configuration by identifying which settings most affect performance.
-      - Built a multimodal Transformer so a network agent could rank and recommend configuration changes.
+      - Built machine learning models so a network agent could rank and recommend configuration changes.
 education:
   - name: North Carolina State University
     logo: ncsu-logo.svg
