@@ -1,0 +1,22 @@
+<section id="{{ include.id }}" aria-labelledby="{{ include.id }}-heading">
+  <h2 id="{{ include.id }}-heading">{{ include.title }}</h2>
+  <ul class="jobs {{ include.group }}">
+    {% for item in site.data.experience[include.group] %}
+      <li>
+        {% if item.logo %}
+          <img src="{{ item.logo | prepend: '/assets/images/' | relative_url }}" width="46" height="46" alt="">
+        {% endif %}
+        <div class="job-content">
+          <div class="job-heading">
+            <h3>{{ item.name | escape }}</h3>
+            <span class="date">{{ item.period | escape }}</span>
+            <p class="role">{{ item.role | escape }}</p>
+          </div>
+          {% if item.note %}
+            <div class="job-note">{{ item.note | markdownify }}</div>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

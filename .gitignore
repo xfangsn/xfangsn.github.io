@@ -1,10 +1,7 @@
 _site/
-.jekyll-cache/
 .sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
 .DS_Store
-*/.DS_Store
-*/*/.DS_Store
-Gemfile.lock
-package-lock.json
-node_modules/
-.ruby-version

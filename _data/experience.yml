@@ -1,0 +1,29 @@
+industry:
+  - name: Meta
+    logo: meta_min.svg
+    period: May – Aug 2026
+    role: Software Engineer Intern, Machine Learning
+    note: |
+      I worked on ad ranking and conversion models with the Ranking & Foundational AI team.
+  - name: AT&T Labs
+    logo: att_min.svg
+    period: Jun – Aug 2025
+    role: Research Intern
+    note: |
+      I worked on foundation models for 5G cellular network data in the AT&T Labs research internship program.
+education:
+  - name: North Carolina State University
+    logo: ncsu-logo.svg
+    period: Jan 2023 – Present
+    role: Ph.D. in Computer Science
+    note: Department of Computer Science
+  - name: Syracuse University
+    logo: syracuse-logo.svg
+    period: Aug 2021 – Dec 2022
+    role: M.S. in Computer Engineering
+    note: Department of Electrical Engineering and Computer Science
+  - name: Northeastern University
+    logo: neu-logo.svg
+    period: Aug 2017 – Jun 2021
+    role: B.Eng. in Software Engineering
+    note: Software College

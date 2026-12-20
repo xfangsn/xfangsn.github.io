@@ -1,0 +1,40 @@
+<section class="paper-group" aria-labelledby="papers-{{ include.heading | slugify }}">
+  <h3 id="papers-{{ include.heading | slugify }}" class="paper-group-title">{{ include.heading }}</h3>
+  <ul>
+    {% for paper in include.papers %}
+      <li data-type="{{ paper.type | escape }}" data-selected="{{ paper.selected | default: false }}">
+        {% if paper.image %}
+          <a class="figure" href="{{ paper.image | prepend: '/assets/images/papers/' | relative_url }}" aria-label="Enlarge figure for {{ paper.title | escape }}">
+            <img src="{{ paper.image | prepend: '/assets/images/papers/' | relative_url }}" alt="Figure from {{ paper.title | escape }}" loading="lazy">
+            {% include icon.html name="zoom" %}
+          </a>
+        {% endif %}
+        <div class="paper-info">
+          <p class="venue">
+            <span>{{ paper.venue_short | default: paper.type | escape }} {{ paper.year }}</span>
+            <span class="venue-name">{{ paper.venue | escape }}</span>
+          </p>
+          <h4><a href="{{ paper.paper }}">{{ paper.title | escape }}</a></h4>
+          <p class="authors">
+            {%- assign authors = paper.authors | split: ',' -%}
+            {%- for entry in authors -%}
+              {%- assign name = entry | strip -%}
+              <span class="author">
+                {%- if name == site.data.profile.name -%}<strong>{{ name | escape }}</strong>
+                {%- else -%}{{ name | escape }}{%- endif -%}
+                {%- if paper.corresponding contains name -%}
+                  <sup class="corresponding" role="img" aria-label="Corresponding author" title="Corresponding author">{% include icon.html name="email" %}</sup>
+                {%- endif -%}
+              </span>{% unless forloop.last %}, {% endunless %}
+            {%- endfor -%}
+          </p>
+          <div class="paper-links">
+            <a href="{{ paper.paper }}">{% include icon.html name="paper" %}Paper</a>
+            {% if paper.code %}<a href="{{ paper.code }}">{% include icon.html name="github" %}Code</a>{% endif %}
+            {% if paper.project %}<a href="{{ paper.project }}">{% include icon.html name="external" %}Project</a>{% endif %}
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

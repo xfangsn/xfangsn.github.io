@@ -1,0 +1,74 @@
+---
+layout: default
+---
+{% assign person = site.data.profile %}
+<main>
+  <section id="about" class="hero" aria-labelledby="name">
+    <div class="campus" aria-hidden="true"></div>
+    <div class="container">
+      <div class="intro">
+        <div class="identity">
+          <img class="portrait" width="122" height="122" src="{{ person.photo | prepend: '/assets/images/' | relative_url }}" alt="{{ person.name }}">
+          <div>
+            <h1 id="name">{{ person.name }} <span lang="zh-Hans">{{ person.chinese_name }}</span></h1>
+            <p class="position">{{ person.position }}</p>
+            <a class="university" href="{{ person.university_url }}">{{ person.university }}</a>
+          </div>
+        </div>
+        {% if person.availability %}
+          <aside class="availability" aria-labelledby="availability-title">
+            <h2 id="availability-title">{{ person.availability | escape }}</h2>
+            {% if person.availability_details %}{{ person.availability_details | markdownify }}{% endif %}
+            {% if person.availability_topics %}<p class="topics">{{ person.availability_topics | escape }}</p>{% endif %}
+          </aside>
+        {% endif %}
+        <div class="socials">
+          <div class="email-control">
+            <button type="button" class="email-link" data-email="{{ person.email | escape }}" aria-label="Copy email address {{ person.email | escape }}">
+              {% include icon.html name="email" %}<span class="email-value">{{ person.email | escape }}</span>{% include icon.html name="copy" %}
+            </button>
+            <noscript><a class="email-link" href="mailto:{{ person.email | escape }}">{{ person.email | escape }}</a></noscript>
+            <span class="copy-result" role="status" aria-atomic="true"></span>
+          </div>
+          {% for link in person.links %}
+            <a class="social-{{ link.icon }}" href="{{ link.url }}" aria-label="{{ link.label }}" title="{{ link.label }}">{% include icon.html name=link.icon %}<span>{{ link.label }}</span></a>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="container">
+    <div class="profile-details">
+      <section class="bio" aria-labelledby="bio-heading">
+        <h2 id="bio-heading">About me</h2>
+        {{ person.bio | markdownify }}
+      </section>
+      {% include experience.html id="experience" group="industry" title="Internships" %}
+    </div>
+    <div class="overview">
+      {% include news.html %}
+      {% include experience.html id="education" group="education" title="Education" %}
+    </div>
+    {% include publications.html %}
+    {% include academic.html %}
+    <section id="contact" class="contact{% if person.mapmyvisitors_id %} with-globe{% endif %}" aria-labelledby="contact-heading">
+      <div>
+        <h2 id="contact-heading">Contact</h2>
+        <p>{{ person.contact_note }}</p>
+      </div>
+      <div class="address">
+        <div>
+          <a class="contact-email" href="mailto:{{ person.email }}">{% include icon.html name="email" %}<span class="email-value">{{ person.email | escape }}</span></a>
+          <button class="icon-button enhanced" id="copy" aria-label="Copy email address" title="Copy email address" data-email="{{ person.email }}">{% include icon.html name="copy" %}</button>
+          <span class="copy-result" role="status"></span>
+        </div>
+        <a href="{{ person.map | escape }}">{% include icon.html name="map" %}{{ person.address }}</a>
+      </div>
+      {% if person.mapmyvisitors_id %}
+        <div class="visitor-globe" aria-label="Visitor locations" role="group">
+          <script async id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d={{ person.mapmyvisitors_id | uri_escape }}"></script>
+        </div>
+      {% endif %}
+    </section>
+  </div>
+</main>

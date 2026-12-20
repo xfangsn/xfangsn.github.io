@@ -1,37 +1,36 @@
-current:
-  - date: "Sep 2026"
-    content: "Serve as reviewer in ICLR27"
-  - date: "Feb 2026"
-    content: "I get awarded a Academic Travel Grants, thanks for my department."
-  - date: "Feb 2026"
-    content: "I will work as SDE intern at Meta this summer."
-  - date: "Feb 2026"
-    content: "Serve as reviewer in UAI26"
-  - date: "Jan 2026"
-    content: "One first-authored paper is accepted by ICLR 2026"
-  - date: "Aug 2025"
-    content: "Serve as reviewer in AAAI26 for main track and special track"
-  - date: "Jun 2025"
-    content: "I start a research intern for AT&T Labs in this summer"
-  - date: "May 2025"
-    content: "I pass the written preliminary exam and become a Ph.D. candidate, a lot of thanks to my advisor and department"
-  - date: "Jan 2025"
-    content: "Serve as reviewer in ICML25"
-  - date: "Jan 2025"
-    content: "Serve as reviewer in IEEE VTC25"
-  - date: "Oct 2024"
-    content: "I get awarded AIES'24 Student Travel Award"
-  - date: "Jul 2024"
-    content: "One first-authored paper is accepted by AIES 2024."
-  - date: "Jul 2024"
-    content: "I get awarded a Academic Travel Grants, thanks for my department."
-  - date: "May 2024"
-    content: "I get awarded a scholarship from UAI 2024"
-  - date: "Apr 2024"
-    content: "One first-authored paper is accepted by UAI 2024"
-  - date: "Nov 2023"
-    content: "I get awarded a Academic Travel Grants, thanks for my department."
-  - date: "Apr 2023"
-    content: "I get awarded a Summer Graduate Award (SGA), thanks for my department."
-  - date: "Jan 2023"
-    content: "I join in NCSU as a Ph.D. student."
+- date: Sep 2026
+  text: "I’m reviewing for **ICLR 2027**."
+- date: Feb 2026
+  text: "I received an Academic Travel Grant from **NC State**."
+- date: Feb 2026
+  text: "I accepted a summer internship at **Meta**."
+- date: Feb 2026
+  text: "I’m reviewing for **UAI 2026**."
+- date: Jan 2026
+  text: "**ICLR 2026** accepted our [paper on critical weights](https://openreview.net/forum?id=J2gI585XDK)."
+- date: Aug 2025
+  text: "I’m reviewing for the main and social impact tracks at **AAAI 2026**."
+- date: Jun 2025
+  text: "I joined **AT&T Labs** as a summer research intern."
+- date: May 2025
+  text: "I passed my written preliminary exam and became a Ph.D. candidate."
+- date: Jan 2025
+  text: "I’m reviewing for **ICML 2025**."
+- date: Jan 2025
+  text: "I’m reviewing for **IEEE VTC 2025**."
+- date: Oct 2024
+  text: "I received a Student Travel Award from **AIES 2024**."
+- date: Jul 2024
+  text: "Our [paper on representation magnitude](https://arxiv.org/abs/2407.16164) was accepted at **AIES 2024**."
+- date: Jul 2024
+  text: "I received an Academic Travel Grant from **NC State**."
+- date: May 2024
+  text: "I received a scholarship from **UAI 2024**."
+- date: Apr 2024
+  text: "Our [paper on center-based relaxed learning](https://arxiv.org/abs/2404.17674) was accepted at **UAI 2024**."
+- date: Nov 2023
+  text: "I received an Academic Travel Grant from **NC State**."
+- date: Apr 2023
+  text: "I received a Summer Graduate Award from **NC State**."
+- date: Jan 2023
+  text: "I started my Ph.D. in Computer Science at **NC State**."

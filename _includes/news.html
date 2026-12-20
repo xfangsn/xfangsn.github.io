@@ -1,0 +1,18 @@
+<section id="news" aria-labelledby="news-heading">
+  <div class="heading">
+    <h2 id="news-heading">News</h2>
+    {% if site.data.news.size > 5 %}
+      <button class="text-action enhanced" id="news-switch" aria-expanded="false" aria-controls="news-list">
+        <span>View all</span> {% include icon.html name="right" %}
+      </button>
+    {% endif %}
+  </div>
+  <ol class="timeline" id="news-list">
+    {% for item in site.data.news %}
+      <li>
+        <time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date }}</time>
+        <div>{{ item.text | markdownify }}</div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>

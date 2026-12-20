@@ -1,0 +1,35 @@
+{% assign academic = site.data.academic %}
+<div class="academic">
+  <div>
+    <section id="teaching" aria-labelledby="teaching-heading">
+      <h2 id="teaching-heading">Teaching</h2>
+      <h3 class="group-title">Teaching assistant at NC State University</h3>
+      <ul class="courses">
+        {% for item in academic.teaching %}
+          <li>
+            <a href="{{ item.link | escape }}">{{ item.name }} {% include icon.html name="external" %}</a>
+            <p>{{ item.course }} · {{ item.term | escape }}</p>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+    <section id="service" aria-labelledby="service-heading">
+      <h2 id="service-heading">Service</h2>
+      <h3 class="group-title">Program committee member and reviewer</h3>
+      <ul class="service-list">
+        {% for item in academic.service %}<li><a href="{{ item.link }}">{{ item.name }}</a></li>{% endfor %}
+      </ul>
+    </section>
+  </div>
+  <section id="awards" aria-labelledby="awards-heading">
+    <h2 id="awards-heading">Awards &amp; Grants</h2>
+    <ul class="awards">
+      {% for item in academic.awards %}
+        <li>
+          <div><h3>{{ item.name }}</h3><p>{{ item.org }}</p></div>
+          <time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date }}</time>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>

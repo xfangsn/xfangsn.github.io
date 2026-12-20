@@ -1,0 +1,41 @@
+<section id="publications" aria-labelledby="publications-heading">
+  <div class="heading">
+    <h2 id="publications-heading">Publications</h2>
+    <div class="filters enhanced" role="group" aria-label="Filter publications">
+      <button data-filter="All" aria-pressed="true">All <span>{{ site.data.publications.size }}</span></button>
+      {% if site.show_selected_publications %}
+        <button data-filter="Selected" aria-pressed="false">Selected</button>
+      {% endif %}
+      {% assign categories = 'Conference,Workshop,Journal,Preprint' | split: ',' %}
+      {% for category in categories %}
+        <button data-filter="{{ category }}" aria-pressed="false">{{ category }}s</button>
+      {% endfor %}
+    </div>
+  </div>
+  <p class="author-key">{% include icon.html name="email" %} Corresponding author</p>
+  <span class="sr-only" role="status" id="filter-result"></span>
+  <div id="papers">
+    {% for category in categories %}
+      {% assign group = site.data.publications | where: 'type', category %}
+      {% if group.size > 0 %}
+        {% assign heading = category | append: 's' %}
+        {% include publication-group.html heading=heading papers=group %}
+      {% endif %}
+    {% endfor %}
+    {% comment %}Keep uncategorized entries visible in All.{% endcomment %}
+    {% assign others = '' | split: ',' %}
+    {% for paper in site.data.publications %}
+      {% unless categories contains paper.type %}
+        {% assign others = others | push: paper %}
+      {% endunless %}
+    {% endfor %}
+    {% if others.size > 0 %}
+      {% include publication-group.html heading="Other publications" papers=others %}
+    {% endif %}
+  </div>
+  <dialog id="viewer" aria-labelledby="caption">
+    <button id="dismiss" class="icon-button" aria-label="Close figure">{% include icon.html name="close" %}</button>
+    <img alt="">
+    <p id="caption"></p>
+  </dialog>
+</section>

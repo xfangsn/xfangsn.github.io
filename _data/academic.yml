@@ -1,0 +1,50 @@
+teaching:
+  - name: Fundamentals of Applied AI
+    course: CSC 201
+    term: Fall 2026
+    link: https://webappprd.acs.ncsu.edu/php/coursecat/syllabus.php?strm=2268&class_nbr=11509
+  - name: Artificial Intelligence of Things
+    course: CSC 591
+    term: Spring 2026
+    link: https://engineeringonline.ncsu.edu/online-courses/spring-2026/csc-591-artificial-intelligence-of-things/
+  - name: Deep Learning Beyond Accuracy
+    course: CSC 591/791, ECE 591
+    term: Fall 2024, Spring & Fall 2025
+    link: https://engineeringonline.ncsu.edu/online-courses/fall-2023/csc-591-607-deep-learning-beyond-accuracy/
+service:
+  - name: ICLR 2027
+    link: https://iclr.cc/Conferences/2027/index.html
+  - name: UAI 2026
+    link: https://www.auai.org/uai2026/
+  - name: AAAI 2026
+    link: https://aaai.org/conference/aaai/aaai-26/2026-program-committee/
+  - name: AAAI 2026 · AI for Social Impact
+    link: https://aaai.org/conference/aaai/aaai-26/2026-program-committee/
+  - name: ICML 2025
+    link: https://icml.cc/Conferences/2025/ProgramCommittee
+  - name: IEEE VTC 2025
+    link: http://events.vtsociety.org/vtc2025-spring/wp-content/uploads/sites/45/2025/06/vtc2025spring_FPweb.pdf
+  - name: WANT at ICML 2024
+    link: https://want-ai-hpc.github.io/icml2024/organizers
+awards:
+  - name: Academic Travel Grant
+    org: NC State University
+    date: Feb 2026
+  - name: Student Travel Award
+    org: AIES
+    date: Oct 2024
+  - name: Academic Travel Grant
+    org: NC State University
+    date: Jul 2024
+  - name: Conference Scholarship
+    org: UAI
+    date: May 2024
+  - name: Academic Travel Grant
+    org: NC State University
+    date: Nov 2023
+  - name: Summer Graduate Award
+    org: NC State University
+    date: Apr 2023
+  - name: Graduate Student Grant
+    org: Syracuse University
+    date: May 2021
