@@ -29,7 +29,9 @@ bundle exec jekyll serve --host 127.0.0.1 --port 4188
 
 Selected 筛选暂时关闭，论文中的 `selected: true` 标记保留。要重新显示此选项，在 `_config.yml` 中将 `show_selected_publications` 改为 `true` 并重启 Jekyll。默认仍显示全部论文。
 
-默认显示日景。右上角的月亮按钮切换到夜景，浏览器会在本地记住选择。关闭 JavaScript 后仍能阅读全部论文、动态与经历。为兼容旧链接，脚本保留了 `#about-me`、`#profession`、`#services` 和 `#award` 的跳转。
+默认使用 **Follow system**，网页配色和钟楼插画随浏览器的浅色或深色外观即时切换。右上角的外观菜单可选择 **Light** 或 **Dark** 固定主题，选择 **Follow system** 即可恢复自动切换。浏览器会在本地记住手动选择。
+
+关闭 JavaScript 后仍能阅读全部论文、动态与经历。为兼容旧链接，脚本保留了 `#about-me`、`#profession`、`#services` 和 `#award` 的跳转。
 
 ## 补充实习经历
 

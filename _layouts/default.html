@@ -14,7 +14,8 @@
   <script>
     document.documentElement.classList.add('js');
     try {
-      if (localStorage.getItem('xf-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+      const mode = localStorage.getItem('xf-theme-mode');
+      if (mode === 'light' || mode === 'dark') document.documentElement.dataset.theme = mode;
     } catch (_) {}
   </script>
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
@@ -42,9 +43,16 @@
         <a href="#contact">Contact</a>
       </nav>
       <div class="actions enhanced">
-        <button class="icon-button" id="theme-switch" aria-label="Switch to dark theme">
-          {% include icon.html name="moon" %}{% include icon.html name="sun" %}
-        </button>
+        <details class="appearance">
+          <summary id="theme-switch" class="icon-button" aria-label="Appearance" title="Appearance">
+            {% include icon.html name="auto" %}{% include icon.html name="sun" %}{% include icon.html name="moon" %}
+          </summary>
+          <div class="theme-options" role="group" aria-label="Appearance">
+            <button type="button" data-mode="system">{% include icon.html name="auto" %}Follow system</button>
+            <button type="button" data-mode="light">{% include icon.html name="sun" %}Light</button>
+            <button type="button" data-mode="dark">{% include icon.html name="moon" %}Dark</button>
+          </div>
+        </details>
         <button class="icon-button" id="menu-switch" aria-controls="navigation" aria-expanded="false" aria-label="Menu">
           {% include icon.html name="menu" %}{% include icon.html name="close" %}
         </button>

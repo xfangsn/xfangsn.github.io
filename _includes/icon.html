@@ -1,5 +1,6 @@
 <svg class="icon icon-{{ include.name }}" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 {%- case include.name -%}
+{%- when 'auto' -%}<circle cx="12" cy="12" r="8.8"/><path fill="currentColor" stroke="none" d="M12 3.2a8.8 8.8 0 0 1 0 17.6Z"/>
 {%- when 'moon' -%}<path d="M20.9 13.35A9.15 9.15 0 0 1 10.65 3.1 9.02 9.02 0 1 0 20.9 13.35Z"/>
 {%- when 'sun' -%}<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
 {%- when 'menu' -%}<path d="M3 6h18M3 12h18M3 18h18"/>

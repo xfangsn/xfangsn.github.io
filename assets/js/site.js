@@ -3,16 +3,40 @@
   const one = selector => document.querySelector(selector);
   const all = selector => [...document.querySelectorAll(selector)];
   const root = document.documentElement;
-  const theme = one('#theme-switch');
-  const syncTheme = () => {
-    const target = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    theme.setAttribute('aria-label', 'Switch to ' + target + ' theme');
+  const appearance = one('.appearance');
+  const themeSwitch = one('#theme-switch');
+  const modes = all('.theme-options button');
+  const setMode = mode => {
+    // Without an override, CSS follows the system as it changes.
+    if (mode === 'dark' || mode === 'light') root.dataset.theme = mode;
+    else delete root.dataset.theme;
+    for (const option of modes) {
+      const active = option.dataset.mode === (root.dataset.theme || 'system');
+      option.setAttribute('aria-pressed', active);
+      if (active) {
+        themeSwitch.title = 'Appearance (' + option.textContent.trim() + ')';
+        themeSwitch.setAttribute('aria-label', themeSwitch.title);
+      }
+    }
   };
-  syncTheme();
-  theme.addEventListener('click', () => {
-    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    try { localStorage.setItem('xf-theme', root.dataset.theme); } catch (_) {}
-    syncTheme();
+  setMode(root.dataset.theme);
+  const closeAppearance = () => {
+    appearance.open = false;
+    themeSwitch.focus({preventScroll: true});
+  };
+  for (const option of modes) {
+    option.addEventListener('click', () => {
+      const mode = option.dataset.mode;
+      setMode(mode);
+      try {
+        if (mode === 'system') localStorage.removeItem('xf-theme-mode');
+        else localStorage.setItem('xf-theme-mode', mode);
+      } catch (_) { /* The choice still works in this tab without storage. */ }
+      closeAppearance();
+    });
+  }
+  window.addEventListener('storage', event => {
+    if (event.key === 'xf-theme-mode' || event.key === null) setMode(event.newValue);
   });
 
   const menu = one('#menu-switch');
@@ -25,12 +49,16 @@
   };
   menu.addEventListener('click', () => toggleMenu(!nav.classList.contains('open')));
   document.addEventListener('click', event => {
+    if (!appearance.contains(event.target)) appearance.open = false;
+    else toggleMenu(false);
     if (!more.contains(event.target)) more.open = false;
     if (event.target.closest('a') || !event.target.closest('.masthead')) toggleMenu(false);
   });
   document.addEventListener('keydown', event => {
     if (event.key !== 'Escape') return;
-    if (more.open) {
+    if (appearance.open) {
+      closeAppearance();
+    } else if (more.open) {
       more.open = false;
       one('.more summary').focus();
     } else if (nav.classList.contains('open')) {
@@ -39,6 +67,7 @@
     }
   });
   document.addEventListener('focusin', event => {
+    if (!appearance.contains(event.target)) appearance.open = false;
     if (!more.contains(event.target)) more.open = false;
     if (!event.target.closest('.masthead')) toggleMenu(false);
   });
