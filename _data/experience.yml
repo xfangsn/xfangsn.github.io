@@ -2,7 +2,7 @@ industry:
   - name: Meta
     logo: meta_min.svg
     period: May – Aug 2026
-    role: Software Engineer Intern, Machine Learning
+    role: Software Engineer Intern, Machine Learning (PhD)
     team: Ranking & Foundational AI Team
     note: |
       - Used match confidence and other signals to assess the quality of offline conversion labels for ad ranking.
