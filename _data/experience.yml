@@ -4,15 +4,15 @@ industry:
     period: May – Aug 2026
     role: Software Engineer Intern, Machine Learning
     note: |
-      - Used SQL to compare the reliability of matched and modeled offline conversion labels for ad ranking.
-      - Developed source-level and per-example weighting methods to reduce the impact of noisy labels.
+      - Used match confidence and other signals to assess the quality of offline conversion labels for ad ranking.
+      - Weighted training data by label source, then used label quality signals to learn a weight for each example.
   - name: AT&T Labs
     logo: att_min.svg
     period: Jun – Aug 2025
-    role: Research Intern
+    role: Research Intern (Sr Associate Student Intern Technical II)
     note: |
-      - Built a multimodal Transformer to predict base station performance from settings, time series, and spatial data.
-      - Turned the model into a service that lets a network agent rank configuration changes for engineers to review.
+      - Helped automate 5G base station configuration by identifying which settings most affect performance.
+      - Built a multimodal Transformer so a network agent could rank and recommend configuration changes.
 education:
   - name: North Carolina State University
     logo: ncsu-logo.svg
