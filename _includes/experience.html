@@ -11,6 +11,9 @@
             <h3>{{ item.name | escape }}</h3>
             <span class="date">{{ item.period | escape }}</span>
             <p class="role">{{ item.role | escape }}</p>
+            {% if item.team %}
+              <p class="job-team">{{ item.team | escape }}</p>
+            {% endif %}
           </div>
           {% if item.note %}
             <div class="job-note">{{ item.note | markdownify }}</div>

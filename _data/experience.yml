@@ -3,6 +3,7 @@ industry:
     logo: meta_min.svg
     period: May – Aug 2026
     role: Software Engineer Intern, Machine Learning
+    team: Ranking & Foundational AI Team
     note: |
       - Used match confidence and other signals to assess the quality of offline conversion labels for ad ranking.
       - Assigned weights by label source so noisier modeled conversions had less influence on training.
@@ -11,6 +12,7 @@ industry:
     logo: att_min.svg
     period: Jun – Aug 2025
     role: Research Intern (Sr Associate Student Intern Technical II)
+    team: Network Foundation Model (NFM) Program
     note: |
       - Helped automate 5G base station configuration by identifying which settings most affect performance.
       - Built machine learning models so a network agent could rank and recommend configuration changes.

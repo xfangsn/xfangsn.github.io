@@ -42,14 +42,13 @@ industry:
   - name: 公司名称
     period: May – Aug 2027
     role: 职位名称
+    team: 团队或项目名称
     note: |
-      团队和研究方向。
-
       - 主要工作与个人贡献。
       - 实验结果或[公开项目链接](https://example.org/)。
 ```
 
-`logo` 是可选项。如需显示图标，可在 `role` 同级加入 `logo: company.svg`，并将文件放在 `assets/images/`。
+`team` 和 `logo` 都是可选项。省略 `team` 即可隐藏团队或项目名称。如需显示图标，可在 `role` 同级加入 `logo: company.svg`，并将文件放在 `assets/images/`。
 
 ## 访客地球仪
 

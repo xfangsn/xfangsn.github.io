@@ -256,13 +256,12 @@ time, .date { white-space: nowrap; color: var(--muted); font-size: 13.5px; font-
 .jobs > li { display: grid; grid-template-columns: var(--logo-size) minmax(0, 1fr); gap: 18px; }
 .jobs > li + li { border-top: 1px solid var(--line); padding-top: 13px; margin-top: 13px; }
 .jobs > li > img { width: 100%; height: var(--logo-size); object-fit: contain; align-self: center; }
-.job-content { grid-column: 2; overflow-wrap: anywhere; }
+.job-content { grid-column: 2; overflow-wrap: anywhere; container-type: inline-size; }
 .job-content:only-child { grid-column: 1 / -1; }
 .job-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; }
 .job-heading h3 { font-size: 17px; }
 .job-heading .date { margin-left: auto; }
 .education { --logo-size: clamp(52px, 5vw, 66px); }
-.education .job-content { container-type: inline-size; }
 .education .job-heading { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
 .education .role { grid-column: 1 / -1; }
 @container (max-width: 385px) {
@@ -288,6 +287,14 @@ time, .date { white-space: nowrap; color: var(--muted); font-size: 13.5px; font-
 .industry > li + li { margin-top: var(--divider-space); padding-top: var(--divider-space); }
 .industry .job-heading h3 { font-size: 20px; }
 .industry .role { font-size: 16px; font-weight: 500; }
+.job-team {
+  flex-basis: 100%; order: 2; text-wrap: balance;
+  font-size: 14px; line-height: 1.45; font-weight: 560; color: var(--notice-label);
+}
+@container (min-width: 1010px) {
+  .industry .job-heading .role { flex: initial; }
+  .job-team { flex-basis: auto; order: 0; border-left: 1px solid var(--stroke); padding-left: 15px; }
+}
 .industry .job-note { font-size: 15.5px; margin-top: 6px; line-height: 1.68; color: var(--text); max-width: 98ch; }
 @media (min-width: 851px) {
   .overview { padding-block: 36px; }
