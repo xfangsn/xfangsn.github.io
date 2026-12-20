@@ -4,18 +4,18 @@ industry:
     period: May – Aug 2026
     role: Software Engineer Intern, Machine Learning (PhD)
     team: Ranking & Foundational AI Team
-    note: |
-      - Used match confidence and other signals to assess the quality of offline conversion labels for ad ranking.
-      - Assigned weights by label source so noisier modeled conversions had less influence on training.
-      - Developed a method that learns a weight for each training example from label quality signals.
+    note: >-
+      I worked on **large-scale ad ranking**, focusing on how to predict offline conversions when the link between an ad and a purchase is uncertain.
+      I developed methods that use **label quality** signals to give more weight to reliable training examples.
+      This improved conversion predictions in offline tests.
   - name: AT&T Labs
     logo: att_min.svg
     period: Jun – Aug 2025
     role: Research Intern (Sr Associate Student Intern Technical II)
     team: Network Foundation Model (NFM) Program
-    note: |
-      - Helped automate 5G base station configuration by identifying which settings most affect performance.
-      - Built machine learning models so a network agent could rank and recommend configuration changes.
+    note: >-
+      My work focused on **automating 5G base station configuration**.
+      I built machine learning models that let a network agent compare settings and recommend the changes most likely to improve network performance.
 education:
   - name: North Carolina State University
     logo: ncsu-logo.svg
