@@ -4,13 +4,13 @@ industry:
     period: May – Aug 2026
     role: Software Engineer Intern, Machine Learning
     note: |
-      I worked on ad ranking and conversion models with the Ranking & Foundational AI team.
+      I improved how ad ranking models predict offline conversions by giving more weight to reliable labels.
   - name: AT&T Labs
     logo: att_min.svg
     period: Jun – Aug 2025
     role: Research Intern
     note: |
-      I worked on foundation models for 5G cellular network data in the AT&T Labs research internship program.
+      I built a Transformer that helps a network agent rank base station configurations by predicted performance.
 education:
   - name: North Carolina State University
     logo: ncsu-logo.svg
