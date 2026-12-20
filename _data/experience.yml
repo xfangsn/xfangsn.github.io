@@ -4,13 +4,15 @@ industry:
     period: May – Aug 2026
     role: Software Engineer Intern, Machine Learning
     note: |
-      I improved how ad ranking models predict offline conversions by giving more weight to reliable labels.
+      - Used SQL to compare the reliability of matched and modeled offline conversion labels for ad ranking.
+      - Developed source-level and per-example weighting methods to reduce the impact of noisy labels.
   - name: AT&T Labs
     logo: att_min.svg
     period: Jun – Aug 2025
     role: Research Intern
     note: |
-      I built a Transformer that helps a network agent rank base station configurations by predicted performance.
+      - Built a multimodal Transformer to predict base station performance from settings, time series, and spatial data.
+      - Turned the model into a service that lets a network agent rank configuration changes for engineers to review.
 education:
   - name: North Carolina State University
     logo: ncsu-logo.svg
