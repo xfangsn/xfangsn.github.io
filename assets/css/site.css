@@ -278,10 +278,13 @@ time, .date { white-space: nowrap; color: var(--muted); font-size: 13.5px; font-
 .job-note li::marker { color: var(--accent); }
 .job-note a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 #experience { padding-block: 34px; border-bottom: 1px solid var(--line); }
-.industry { --logo-size: clamp(60px, 5.4vw, 72px); }
-.industry > li { gap: 20px; }
+.industry {
+  --logo-size: clamp(60px, 5.4vw, 72px);
+  --divider-space: clamp(18px, 4vh - 12px, 28px);
+}
+.jobs.industry > li { column-gap: clamp(18px, 2.4vw, 34px); }
 .industry > li > img { max-height: 60px; align-self: start; }
-.industry > li + li { margin-top: 21px; padding-top: 21px; }
+.industry > li + li { margin-top: var(--divider-space); padding-top: var(--divider-space); }
 .industry .job-heading h3 { font-size: 20px; }
 .industry .role { font-size: 16px; font-weight: 500; }
 .industry .job-note { font-size: 15.5px; margin-top: 6px; line-height: 1.68; color: var(--text); max-width: 98ch; }
@@ -440,6 +443,7 @@ dialog img { width: 100%; max-height: 65vh; object-fit: contain; }
   .contact .address { padding-top: 0; }
   .timeline li { font-size: 15px; padding-left: 22px; grid-template-columns: 88px 1fr; }
   .jobs { --logo-size: clamp(46px, 14vw, 64px); }
+  .industry { --divider-space: 25px; }
   .jobs > li { gap: 16px; }
   #experience { padding-block: 32px; }
   #publications { padding: 32px 0 8px; }
@@ -509,30 +513,28 @@ dialog img { width: 100%; max-height: 65vh; object-fit: contain; }
 }
 /* Fit both current internships on shorter laptop screens without clipping new content. */
 @media (min-width: 851px) and (min-height: 826px) and (max-height: 949px) {
-  .intro { padding-block: clamp(16px, 12vh - 82px, 30px); }
-  .bio { padding-block: 16px; }
+  .intro { padding-block: clamp(16px, 22vh - 174px, 30px); }
+  .bio { padding-block: 14px; }
   .availability { margin-top: 17px; padding-block: 12px; }
   .socials { margin-top: 16px; }
   #experience { padding-block: 20px; }
   .industry { margin-top: 17px; }
-  .industry > li + li { margin-top: 15px; padding-top: 15px; }
 }
 @media (min-width: 851px) and (max-height: 825px) {
   :root { --header: 62px; }
-  .intro { padding-block: clamp(13px, 9vh - 52px, 22px); }
+  .intro { padding-block: clamp(13px, 15vh - 103px, 22px); }
   h1 { font-size: clamp(48px, 4.7vw, 60px); margin-bottom: 6px; }
   .position, .university { font-size: 16px; line-height: 1.45; }
   .portrait { width: clamp(86px, 8vw, 108px); }
   .availability { padding: 11px 16px; margin-top: 16px; }
   .availability p { font-size: 14.5px; margin-top: 4px; }
   .availability .topics { font-size: 13.5px; }
-  .bio { font-size: 15.5px; padding-block: 15px; line-height: 1.48; }
+  .bio { font-size: 15.5px; padding-block: 12px; line-height: 1.48; }
   .socials { margin-top: 15px; }
   #experience { padding-block: 18px; }
   #experience h2 { font-size: 32px; }
   .industry { margin-top: 15px; }
   .industry > li > img { max-height: 56px; }
-  .industry > li + li { margin-top: 12px; padding-top: 12px; }
   .industry .job-note { margin-top: 3px; line-height: 1.5; }
 }
 @media (min-width: 851px) and (max-height: 759px) {
@@ -541,10 +543,9 @@ dialog img { width: 100%; max-height: 65vh; object-fit: contain; }
   .portrait { width: 96px; }
   .availability { padding-block: 9px; margin-top: 12px; }
   .socials { margin-top: 12px; }
-  .bio { padding-block: 12px; line-height: 1.44; }
+  .bio { line-height: 1.44; }
   #experience { padding-block: 14px; }
   .industry { margin-top: 10px; }
-  .industry > li + li { margin-top: 10px; padding-top: 10px; }
 }
 @media (max-width: 560px) and (max-height: 750px) {
   :root { --header: 53px; }
