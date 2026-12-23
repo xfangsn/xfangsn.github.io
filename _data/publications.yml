@@ -9,6 +9,15 @@
   paper: https://openreview.net/forum?id=J2gI585XDK
   image: iclr26.png
 
+- title: Modulating LLM Behavioral Preferences by Reweighting Just a Few Weights
+  authors: Xingli Fang, Jung-Eun Kim
+  corresponding: [Jung-Eun Kim]
+  venue: arXiv
+  year: 2026
+  type: Preprint
+  paper: https://arxiv.org/abs/2612.32819
+  image: blade26.svg
+
 - title: Decoupling Generalizability and Membership Privacy Risks in Neural Networks
   authors: Xingli Fang, Jung-Eun Kim
   corresponding: [Jung-Eun Kim]
